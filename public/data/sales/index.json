@@ -1,9 +1,8 @@
 {
   "version": 1,
   "status": "ready",
-  "collectedOn": "2026-11-27",
+  "collectedOn": "2026-12-01",
   "months": [
-    "202512",
     "202601",
     "202602",
     "202603",
@@ -14,7 +13,8 @@
     "202608",
     "202609",
     "202610",
-    "202611"
+    "202611",
+    "202612"
   ],
   "source": {
     "name": "국토교통부 아파트 매매 실거래가 상세 자료",
@@ -25,127 +25,127 @@
     {
       "code": "11110",
       "name": "서울특별시 종로구",
-      "asset": "sales-11110-3f941ba563e0.json.gz"
+      "asset": "sales-11110-366d09306e0d.json.gz"
     },
     {
       "code": "11140",
       "name": "서울특별시 중구",
-      "asset": "sales-11140-a061e41e3e8d.json.gz"
+      "asset": "sales-11140-34c90238de7f.json.gz"
     },
     {
       "code": "11170",
       "name": "서울특별시 용산구",
-      "asset": "sales-11170-40b67277ef78.json.gz"
+      "asset": "sales-11170-77a999fb8984.json.gz"
     },
     {
       "code": "11200",
       "name": "서울특별시 성동구",
-      "asset": "sales-11200-d4945b4973fe.json.gz"
+      "asset": "sales-11200-d7df35f4700a.json.gz"
     },
     {
       "code": "11215",
       "name": "서울특별시 광진구",
-      "asset": "sales-11215-85a7a50ba0b6.json.gz"
+      "asset": "sales-11215-59049e84b8a2.json.gz"
     },
     {
       "code": "11230",
       "name": "서울특별시 동대문구",
-      "asset": "sales-11230-1447779bb5dd.json.gz"
+      "asset": "sales-11230-b460a4210242.json.gz"
     },
     {
       "code": "11260",
       "name": "서울특별시 중랑구",
-      "asset": "sales-11260-18a663bb81f7.json.gz"
+      "asset": "sales-11260-7f68f9a04699.json.gz"
     },
     {
       "code": "11290",
       "name": "서울특별시 성북구",
-      "asset": "sales-11290-7520552ec872.json.gz"
+      "asset": "sales-11290-17e20a6c514f.json.gz"
     },
     {
       "code": "11305",
       "name": "서울특별시 강북구",
-      "asset": "sales-11305-ea61cc65a044.json.gz"
+      "asset": "sales-11305-e3f7eb7de0af.json.gz"
     },
     {
       "code": "11320",
       "name": "서울특별시 도봉구",
-      "asset": "sales-11320-54771af44681.json.gz"
+      "asset": "sales-11320-714cf5d5e8a0.json.gz"
     },
     {
       "code": "11350",
       "name": "서울특별시 노원구",
-      "asset": "sales-11350-1e567eaa840c.json.gz"
+      "asset": "sales-11350-befe30acb93b.json.gz"
     },
     {
       "code": "11380",
       "name": "서울특별시 은평구",
-      "asset": "sales-11380-38731195881a.json.gz"
+      "asset": "sales-11380-d455645bbfcb.json.gz"
     },
     {
       "code": "11410",
       "name": "서울특별시 서대문구",
-      "asset": "sales-11410-15caf152ffd3.json.gz"
+      "asset": "sales-11410-07daf48506d6.json.gz"
     },
     {
       "code": "11440",
       "name": "서울특별시 마포구",
-      "asset": "sales-11440-e3c17a1883ad.json.gz"
+      "asset": "sales-11440-51c45a0b85c3.json.gz"
     },
     {
       "code": "11470",
       "name": "서울특별시 양천구",
-      "asset": "sales-11470-315d10b3c66e.json.gz"
+      "asset": "sales-11470-f2f7c30193ae.json.gz"
     },
     {
       "code": "11500",
       "name": "서울특별시 강서구",
-      "asset": "sales-11500-55625cec29d9.json.gz"
+      "asset": "sales-11500-e4d4d5d443e4.json.gz"
     },
     {
       "code": "11530",
       "name": "서울특별시 구로구",
-      "asset": "sales-11530-533decbb4986.json.gz"
+      "asset": "sales-11530-4fa8f8218f9d.json.gz"
     },
     {
       "code": "11545",
       "name": "서울특별시 금천구",
-      "asset": "sales-11545-36d4b920d70c.json.gz"
+      "asset": "sales-11545-a4c6a857d5c3.json.gz"
     },
     {
       "code": "11560",
       "name": "서울특별시 영등포구",
-      "asset": "sales-11560-965dd5adfc04.json.gz"
+      "asset": "sales-11560-6fb0512b2f01.json.gz"
     },
     {
       "code": "11590",
       "name": "서울특별시 동작구",
-      "asset": "sales-11590-821ce15f9244.json.gz"
+      "asset": "sales-11590-2ee2f661dbc4.json.gz"
     },
     {
       "code": "11620",
       "name": "서울특별시 관악구",
-      "asset": "sales-11620-f556bb9cfcc0.json.gz"
+      "asset": "sales-11620-e79231458d18.json.gz"
     },
     {
       "code": "11650",
       "name": "서울특별시 서초구",
-      "asset": "sales-11650-5d0e44596fa8.json.gz"
+      "asset": "sales-11650-d8092fb9e9a9.json.gz"
     },
     {
       "code": "11680",
       "name": "서울특별시 강남구",
-      "asset": "sales-11680-aa7c2a76e60f.json.gz"
+      "asset": "sales-11680-055f1a6eea44.json.gz"
     },
     {
       "code": "11710",
       "name": "서울특별시 송파구",
-      "asset": "sales-11710-b7e13a1c735b.json.gz"
+      "asset": "sales-11710-62c29ab03f44.json.gz"
     },
     {
       "code": "11740",
       "name": "서울특별시 강동구",
-      "asset": "sales-11740-73bdaaf52118.json.gz"
+      "asset": "sales-11740-3c0eac08879d.json.gz"
     },
     {
       "code": "41110",
@@ -155,22 +155,22 @@
     {
       "code": "41111",
       "name": "경기도 수원시 장안구",
-      "asset": "sales-41111-3dc883fb65eb.json.gz"
+      "asset": "sales-41111-1d47c7ae7aa3.json.gz"
     },
     {
       "code": "41113",
       "name": "경기도 수원시 권선구",
-      "asset": "sales-41113-372c2302ddb8.json.gz"
+      "asset": "sales-41113-7e74a0d8cec7.json.gz"
     },
     {
       "code": "41115",
       "name": "경기도 수원시 팔달구",
-      "asset": "sales-41115-d8116f4993dd.json.gz"
+      "asset": "sales-41115-ca0d21dfe651.json.gz"
     },
     {
       "code": "41117",
       "name": "경기도 수원시 영통구",
-      "asset": "sales-41117-d99d14e265c5.json.gz"
+      "asset": "sales-41117-1f343ef0966e.json.gz"
     },
     {
       "code": "41130",
@@ -180,22 +180,22 @@
     {
       "code": "41131",
       "name": "경기도 성남시 수정구",
-      "asset": "sales-41131-52cfd7ed16a8.json.gz"
+      "asset": "sales-41131-03f5a0d4e4d2.json.gz"
     },
     {
       "code": "41133",
       "name": "경기도 성남시 중원구",
-      "asset": "sales-41133-e65d83b1a48d.json.gz"
+      "asset": "sales-41133-c7f91f4c9bef.json.gz"
     },
     {
       "code": "41135",
       "name": "경기도 성남시 분당구",
-      "asset": "sales-41135-ff3bb9a4054b.json.gz"
+      "asset": "sales-41135-cf5ebf470c75.json.gz"
     },
     {
       "code": "41150",
       "name": "경기도 의정부시",
-      "asset": "sales-41150-0944132a17f8.json.gz"
+      "asset": "sales-41150-d8ec5ec59027.json.gz"
     },
     {
       "code": "41170",
@@ -205,12 +205,12 @@
     {
       "code": "41171",
       "name": "경기도 안양시 만안구",
-      "asset": "sales-41171-59304cb48111.json.gz"
+      "asset": "sales-41171-b7d38bd332cf.json.gz"
     },
     {
       "code": "41173",
       "name": "경기도 안양시 동안구",
-      "asset": "sales-41173-286375a24cbb.json.gz"
+      "asset": "sales-41173-606459119bc9.json.gz"
     },
     {
       "code": "41190",
@@ -220,32 +220,32 @@
     {
       "code": "41192",
       "name": "경기도 부천시 원미구",
-      "asset": "sales-41192-71e7fc76c24f.json.gz"
+      "asset": "sales-41192-e11c7bead271.json.gz"
     },
     {
       "code": "41194",
       "name": "경기도 부천시 소사구",
-      "asset": "sales-41194-e46343704a7f.json.gz"
+      "asset": "sales-41194-f80fdeced948.json.gz"
     },
     {
       "code": "41196",
       "name": "경기도 부천시 오정구",
-      "asset": "sales-41196-f1c5865f4e9c.json.gz"
+      "asset": "sales-41196-69ad421dcd94.json.gz"
     },
     {
       "code": "41210",
       "name": "경기도 광명시",
-      "asset": "sales-41210-bf56565feabb.json.gz"
+      "asset": "sales-41210-1fe1f311a172.json.gz"
     },
     {
       "code": "41220",
       "name": "경기도 평택시",
-      "asset": "sales-41220-02af2e0d8b92.json.gz"
+      "asset": "sales-41220-c65b00ffe12e.json.gz"
     },
     {
       "code": "41250",
       "name": "경기도 동두천시",
-      "asset": "sales-41250-c53fad40ca6a.json.gz"
+      "asset": "sales-41250-4e49ac0be868.json.gz"
     },
     {
       "code": "41270",
@@ -255,12 +255,12 @@
     {
       "code": "41271",
       "name": "경기도 안산시 상록구",
-      "asset": "sales-41271-256cbcdccb0d.json.gz"
+      "asset": "sales-41271-dad7815800d2.json.gz"
     },
     {
       "code": "41273",
       "name": "경기도 안산시 단원구",
-      "asset": "sales-41273-85022fa3de6d.json.gz"
+      "asset": "sales-41273-f4d1008b7598.json.gz"
     },
     {
       "code": "41280",
@@ -270,57 +270,57 @@
     {
       "code": "41281",
       "name": "경기도 고양시 덕양구",
-      "asset": "sales-41281-fc5b2697c4dd.json.gz"
+      "asset": "sales-41281-7fe4ddc0fe4b.json.gz"
     },
     {
       "code": "41285",
       "name": "경기도 고양시 일산동구",
-      "asset": "sales-41285-9947ed0c7544.json.gz"
+      "asset": "sales-41285-212421f80faf.json.gz"
     },
     {
       "code": "41287",
       "name": "경기도 고양시 일산서구",
-      "asset": "sales-41287-0e91aabbad0d.json.gz"
+      "asset": "sales-41287-cf805c1f8cc9.json.gz"
     },
     {
       "code": "41290",
       "name": "경기도 과천시",
-      "asset": "sales-41290-80b5595991c6.json.gz"
+      "asset": "sales-41290-a00b35401bae.json.gz"
     },
     {
       "code": "41310",
       "name": "경기도 구리시",
-      "asset": "sales-41310-165032b5a10e.json.gz"
+      "asset": "sales-41310-fc5cec60942c.json.gz"
     },
     {
       "code": "41360",
       "name": "경기도 남양주시",
-      "asset": "sales-41360-0b1e2f150225.json.gz"
+      "asset": "sales-41360-4a4c9314292d.json.gz"
     },
     {
       "code": "41370",
       "name": "경기도 오산시",
-      "asset": "sales-41370-7568496ce396.json.gz"
+      "asset": "sales-41370-20e191360012.json.gz"
     },
     {
       "code": "41390",
       "name": "경기도 시흥시",
-      "asset": "sales-41390-f74638de3962.json.gz"
+      "asset": "sales-41390-eba565ca0fa6.json.gz"
     },
     {
       "code": "41410",
       "name": "경기도 군포시",
-      "asset": "sales-41410-edf5f43c9345.json.gz"
+      "asset": "sales-41410-4ded1453ad5d.json.gz"
     },
     {
       "code": "41430",
       "name": "경기도 의왕시",
-      "asset": "sales-41430-9f4002abb4de.json.gz"
+      "asset": "sales-41430-8738cb50af43.json.gz"
     },
     {
       "code": "41450",
       "name": "경기도 하남시",
-      "asset": "sales-41450-d002d682712c.json.gz"
+      "asset": "sales-41450-f6f8349c9122.json.gz"
     },
     {
       "code": "41460",
@@ -330,37 +330,37 @@
     {
       "code": "41461",
       "name": "경기도 용인시 처인구",
-      "asset": "sales-41461-2492214bb453.json.gz"
+      "asset": "sales-41461-2e6dc25ed185.json.gz"
     },
     {
       "code": "41463",
       "name": "경기도 용인시 기흥구",
-      "asset": "sales-41463-5951fffd84cd.json.gz"
+      "asset": "sales-41463-9b6d6d382596.json.gz"
     },
     {
       "code": "41465",
       "name": "경기도 용인시 수지구",
-      "asset": "sales-41465-d03f3dc8ae6d.json.gz"
+      "asset": "sales-41465-22acd78d3121.json.gz"
     },
     {
       "code": "41480",
       "name": "경기도 파주시",
-      "asset": "sales-41480-aaf70ce80301.json.gz"
+      "asset": "sales-41480-ce43982b7aae.json.gz"
     },
     {
       "code": "41500",
       "name": "경기도 이천시",
-      "asset": "sales-41500-6d865a132e2c.json.gz"
+      "asset": "sales-41500-3d76306bfcd6.json.gz"
     },
     {
       "code": "41550",
       "name": "경기도 안성시",
-      "asset": "sales-41550-4524d35088bc.json.gz"
+      "asset": "sales-41550-dcf1f5e60e79.json.gz"
     },
     {
       "code": "41570",
       "name": "경기도 김포시",
-      "asset": "sales-41570-5ad83f0ec6b2.json.gz"
+      "asset": "sales-41570-1684615654df.json.gz"
     },
     {
       "code": "41590",
@@ -370,57 +370,57 @@
     {
       "code": "41591",
       "name": "경기도 화성시 만세구",
-      "asset": "sales-41591-623cab958538.json.gz"
+      "asset": "sales-41591-a4c8a9e5256a.json.gz"
     },
     {
       "code": "41593",
       "name": "경기도 화성시 효행구",
-      "asset": "sales-41593-71945fc79407.json.gz"
+      "asset": "sales-41593-5aecd87fabb4.json.gz"
     },
     {
       "code": "41595",
       "name": "경기도 화성시 병점구",
-      "asset": "sales-41595-b74d15661cab.json.gz"
+      "asset": "sales-41595-583270397407.json.gz"
     },
     {
       "code": "41597",
       "name": "경기도 화성시 동탄구",
-      "asset": "sales-41597-0570c39d6809.json.gz"
+      "asset": "sales-41597-38aeab498b75.json.gz"
     },
     {
       "code": "41610",
       "name": "경기도 광주시",
-      "asset": "sales-41610-6e1eb9dc7e19.json.gz"
+      "asset": "sales-41610-c9755f0e25bc.json.gz"
     },
     {
       "code": "41630",
       "name": "경기도 양주시",
-      "asset": "sales-41630-29a4b47a584a.json.gz"
+      "asset": "sales-41630-e95a0d53c5de.json.gz"
     },
     {
       "code": "41650",
       "name": "경기도 포천시",
-      "asset": "sales-41650-afa20f25ac15.json.gz"
+      "asset": "sales-41650-31576901460b.json.gz"
     },
     {
       "code": "41670",
       "name": "경기도 여주시",
-      "asset": "sales-41670-c81d616d0da4.json.gz"
+      "asset": "sales-41670-1ff78d2215ee.json.gz"
     },
     {
       "code": "41800",
       "name": "경기도 연천군",
-      "asset": "sales-41800-351014326ddd.json.gz"
+      "asset": "sales-41800-2a30d11e2ecb.json.gz"
     },
     {
       "code": "41820",
       "name": "경기도 가평군",
-      "asset": "sales-41820-f8ec69ed2857.json.gz"
+      "asset": "sales-41820-501124a44d8f.json.gz"
     },
     {
       "code": "41830",
       "name": "경기도 양평군",
-      "asset": "sales-41830-e19788116c89.json.gz"
+      "asset": "sales-41830-9ee41c667150.json.gz"
     }
   ]
 }
