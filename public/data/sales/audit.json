@@ -1,6 +1,6 @@
 {
   "apiRequests": 972,
-  "collectedOn": "2026-12-05",
+  "collectedOn": "2026-12-06",
   "months": [
     "202601",
     "202602",
@@ -29,9 +29,9 @@
     {
       "code": "11140",
       "name": "서울특별시 중구",
-      "asset": "sales-11140-79bff20ed4b9.json.gz",
+      "asset": "sales-11140-768988cef15e.json.gz",
       "apartments": 87,
-      "records": 812,
+      "records": 811,
       "cancelled": 49
     },
     {
@@ -39,15 +39,15 @@
       "name": "서울특별시 용산구",
       "asset": "sales-11170-a81069c49e56.json.gz",
       "apartments": 150,
-      "records": 916,
+      "records": 915,
       "cancelled": 41
     },
     {
       "code": "11200",
       "name": "서울특별시 성동구",
-      "asset": "sales-11200-2073d3ff9816.json.gz",
+      "asset": "sales-11200-7feb715b3383.json.gz",
       "apartments": 139,
-      "records": 1388,
+      "records": 1387,
       "cancelled": 50
     },
     {
@@ -93,9 +93,9 @@
     {
       "code": "11320",
       "name": "서울특별시 도봉구",
-      "asset": "sales-11320-049a2c09c58c.json.gz",
+      "asset": "sales-11320-cad476cce2e3.json.gz",
       "apartments": 162,
-      "records": 2766,
+      "records": 2765,
       "cancelled": 66
     },
     {
@@ -109,9 +109,9 @@
     {
       "code": "11380",
       "name": "서울특별시 은평구",
-      "asset": "sales-11380-dacd0d3c3c21.json.gz",
-      "apartments": 336,
-      "records": 3083,
+      "asset": "sales-11380-5b4d6514c58d.json.gz",
+      "apartments": 335,
+      "records": 3086,
       "cancelled": 100
     },
     {
@@ -119,7 +119,7 @@
       "name": "서울특별시 서대문구",
       "asset": "sales-11410-763788b2c4fa.json.gz",
       "apartments": 199,
-      "records": 2365,
+      "records": 2364,
       "cancelled": 67
     },
     {
@@ -135,7 +135,7 @@
       "name": "서울특별시 양천구",
       "asset": "sales-11470-9eb1e546a6e7.json.gz",
       "apartments": 310,
-      "records": 2247,
+      "records": 2246,
       "cancelled": 80
     },
     {
@@ -160,14 +160,14 @@
       "asset": "sales-11545-c4ef86a8e8f4.json.gz",
       "apartments": 99,
       "records": 1297,
-      "cancelled": 36
+      "cancelled": 37
     },
     {
       "code": "11560",
       "name": "서울특별시 영등포구",
-      "asset": "sales-11560-42545ba2ca3b.json.gz",
+      "asset": "sales-11560-036bc41d4c81.json.gz",
       "apartments": 235,
-      "records": 2674,
+      "records": 2676,
       "cancelled": 83
     },
     {
@@ -175,7 +175,7 @@
       "name": "서울특별시 동작구",
       "asset": "sales-11590-7639ff41e3c9.json.gz",
       "apartments": 179,
-      "records": 2046,
+      "records": 2045,
       "cancelled": 53
     },
     {
@@ -199,23 +199,23 @@
       "name": "서울특별시 강남구",
       "asset": "sales-11680-03af189ef3e3.json.gz",
       "apartments": 377,
-      "records": 2399,
+      "records": 2398,
       "cancelled": 123
     },
     {
       "code": "11710",
       "name": "서울특별시 송파구",
-      "asset": "sales-11710-d305fc5b9030.json.gz",
-      "apartments": 323,
+      "asset": "sales-11710-cddcde47811d.json.gz",
+      "apartments": 322,
       "records": 3706,
       "cancelled": 100
     },
     {
       "code": "11740",
       "name": "서울특별시 강동구",
-      "asset": "sales-11740-db6fa838ca08.json.gz",
+      "asset": "sales-11740-8d8e9155b100.json.gz",
       "apartments": 381,
-      "records": 3080,
+      "records": 3078,
       "cancelled": 94
     },
     {
@@ -237,10 +237,10 @@
     {
       "code": "41113",
       "name": "경기도 수원시 권선구",
-      "asset": "sales-41113-1fe9d67445e8.json.gz",
+      "asset": "sales-41113-459b6368e943.json.gz",
       "apartments": 178,
       "records": 5436,
-      "cancelled": 266
+      "cancelled": 267
     },
     {
       "code": "41115",
@@ -271,7 +271,7 @@
       "name": "경기도 성남시 수정구",
       "asset": "sales-41131-be0dcc9e6f0c.json.gz",
       "apartments": 83,
-      "records": 1332,
+      "records": 1330,
       "cancelled": 37
     },
     {
@@ -279,7 +279,7 @@
       "name": "경기도 성남시 중원구",
       "asset": "sales-41133-df349830630c.json.gz",
       "apartments": 89,
-      "records": 1621,
+      "records": 1620,
       "cancelled": 34
     },
     {
@@ -309,9 +309,9 @@
     {
       "code": "41171",
       "name": "경기도 안양시 만안구",
-      "asset": "sales-41171-be0525f6747c.json.gz",
-      "apartments": 171,
-      "records": 2973,
+      "asset": "sales-41171-064d6c4436c3.json.gz",
+      "apartments": 170,
+      "records": 2971,
       "cancelled": 135
     },
     {
@@ -319,7 +319,7 @@
       "name": "경기도 안양시 동안구",
       "asset": "sales-41173-e7c062068fc7.json.gz",
       "apartments": 189,
-      "records": 5196,
+      "records": 5195,
       "cancelled": 157
     },
     {
@@ -335,7 +335,7 @@
       "name": "경기도 부천시 원미구",
       "asset": "sales-41192-219fba568b9e.json.gz",
       "apartments": 292,
-      "records": 4600,
+      "records": 4598,
       "cancelled": 169
     },
     {
@@ -343,7 +343,7 @@
       "name": "경기도 부천시 소사구",
       "asset": "sales-41194-262dc79667c8.json.gz",
       "apartments": 195,
-      "records": 2436,
+      "records": 2437,
       "cancelled": 97
     },
     {
@@ -423,7 +423,7 @@
       "name": "경기도 고양시 일산동구",
       "asset": "sales-41285-3ef6b7d463c4.json.gz",
       "apartments": 103,
-      "records": 2116,
+      "records": 2115,
       "cancelled": 119
     },
     {
@@ -455,15 +455,15 @@
       "name": "경기도 남양주시",
       "asset": "sales-41360-5f9e69af337a.json.gz",
       "apartments": 342,
-      "records": 9358,
+      "records": 9352,
       "cancelled": 508
     },
     {
       "code": "41370",
       "name": "경기도 오산시",
-      "asset": "sales-41370-0ef3b7d4d240.json.gz",
+      "asset": "sales-41370-5b76e1c14604.json.gz",
       "apartments": 111,
-      "records": 3507,
+      "records": 3506,
       "cancelled": 135
     },
     {
@@ -471,7 +471,7 @@
       "name": "경기도 시흥시",
       "asset": "sales-41390-ce333833b58d.json.gz",
       "apartments": 297,
-      "records": 5783,
+      "records": 5782,
       "cancelled": 210
     },
     {
@@ -479,15 +479,15 @@
       "name": "경기도 군포시",
       "asset": "sales-41410-47c50820bd43.json.gz",
       "apartments": 181,
-      "records": 4728,
+      "records": 4727,
       "cancelled": 132
     },
     {
       "code": "41430",
       "name": "경기도 의왕시",
-      "asset": "sales-41430-83a8bd246449.json.gz",
-      "apartments": 91,
-      "records": 2027,
+      "asset": "sales-41430-bd816d2c5090.json.gz",
+      "apartments": 90,
+      "records": 2026,
       "cancelled": 47
     },
     {
@@ -517,17 +517,17 @@
     {
       "code": "41463",
       "name": "경기도 용인시 기흥구",
-      "asset": "sales-41463-3cb1e3a07839.json.gz",
+      "asset": "sales-41463-7d3a42a31f65.json.gz",
       "apartments": 225,
-      "records": 6844,
+      "records": 6851,
       "cancelled": 278
     },
     {
       "code": "41465",
       "name": "경기도 용인시 수지구",
-      "asset": "sales-41465-2de656fca397.json.gz",
+      "asset": "sales-41465-fd52cea06c09.json.gz",
       "apartments": 238,
-      "records": 5936,
+      "records": 5935,
       "cancelled": 150
     },
     {
@@ -597,10 +597,10 @@
     {
       "code": "41597",
       "name": "경기도 화성시 동탄구",
-      "asset": "sales-41597-f8afbd76b82b.json.gz",
+      "asset": "sales-41597-c11da6bf3424.json.gz",
       "apartments": 141,
       "records": 8761,
-      "cancelled": 519
+      "cancelled": 520
     },
     {
       "code": "41610",
