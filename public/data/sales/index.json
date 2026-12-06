@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ready",
-  "collectedOn": "2026-12-06",
+  "collectedOn": "2026-12-07",
   "months": [
     "202601",
     "202602",
@@ -30,7 +30,7 @@
     {
       "code": "11140",
       "name": "서울특별시 중구",
-      "asset": "sales-11140-768988cef15e.json.gz"
+      "asset": "sales-11140-04fe4c1798a6.json.gz"
     },
     {
       "code": "11170",
@@ -90,7 +90,7 @@
     {
       "code": "11440",
       "name": "서울특별시 마포구",
-      "asset": "sales-11440-1ba91a1c5620.json.gz"
+      "asset": "sales-11440-34d19b3af655.json.gz"
     },
     {
       "code": "11470",
@@ -105,7 +105,7 @@
     {
       "code": "11530",
       "name": "서울특별시 구로구",
-      "asset": "sales-11530-48a4f9cb57ea.json.gz"
+      "asset": "sales-11530-5eda78b8c5ae.json.gz"
     },
     {
       "code": "11545",
@@ -115,7 +115,7 @@
     {
       "code": "11560",
       "name": "서울특별시 영등포구",
-      "asset": "sales-11560-036bc41d4c81.json.gz"
+      "asset": "sales-11560-473e7760aa00.json.gz"
     },
     {
       "code": "11590",
@@ -145,7 +145,7 @@
     {
       "code": "11740",
       "name": "서울특별시 강동구",
-      "asset": "sales-11740-8d8e9155b100.json.gz"
+      "asset": "sales-11740-3b2109a27bce.json.gz"
     },
     {
       "code": "41110",
@@ -155,12 +155,12 @@
     {
       "code": "41111",
       "name": "경기도 수원시 장안구",
-      "asset": "sales-41111-08c7e2cf3547.json.gz"
+      "asset": "sales-41111-21f56710ca58.json.gz"
     },
     {
       "code": "41113",
       "name": "경기도 수원시 권선구",
-      "asset": "sales-41113-459b6368e943.json.gz"
+      "asset": "sales-41113-a4009b2ddf95.json.gz"
     },
     {
       "code": "41115",
@@ -170,7 +170,7 @@
     {
       "code": "41117",
       "name": "경기도 수원시 영통구",
-      "asset": "sales-41117-847b94697eb9.json.gz"
+      "asset": "sales-41117-b477fa495812.json.gz"
     },
     {
       "code": "41130",
@@ -260,7 +260,7 @@
     {
       "code": "41273",
       "name": "경기도 안산시 단원구",
-      "asset": "sales-41273-57a4643ab9ed.json.gz"
+      "asset": "sales-41273-d9a6cfdcaeb3.json.gz"
     },
     {
       "code": "41280",
@@ -340,7 +340,7 @@
     {
       "code": "41465",
       "name": "경기도 용인시 수지구",
-      "asset": "sales-41465-fd52cea06c09.json.gz"
+      "asset": "sales-41465-e9cbad868650.json.gz"
     },
     {
       "code": "41480",
