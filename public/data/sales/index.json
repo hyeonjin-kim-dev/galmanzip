@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ready",
-  "collectedOn": "2026-12-12",
+  "collectedOn": "2026-12-13",
   "months": [
     "202601",
     "202602",
@@ -105,7 +105,7 @@
     {
       "code": "11530",
       "name": "서울특별시 구로구",
-      "asset": "sales-11530-a27f611fd435.json.gz"
+      "asset": "sales-11530-a5656248762f.json.gz"
     },
     {
       "code": "11545",
@@ -370,7 +370,7 @@
     {
       "code": "41591",
       "name": "경기도 화성시 만세구",
-      "asset": "sales-41591-2d823c8e9f18.json.gz"
+      "asset": "sales-41591-51b25b99f896.json.gz"
     },
     {
       "code": "41593",
@@ -390,7 +390,7 @@
     {
       "code": "41610",
       "name": "경기도 광주시",
-      "asset": "sales-41610-3d4de431ba33.json.gz"
+      "asset": "sales-41610-9177bb8909ce.json.gz"
     },
     {
       "code": "41630",

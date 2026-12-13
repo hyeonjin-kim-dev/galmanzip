@@ -1,6 +1,6 @@
 {
-  "apiRequests": 1007,
-  "collectedOn": "2026-12-12",
+  "apiRequests": 995,
+  "collectedOn": "2026-12-13",
   "months": [
     "202601",
     "202602",
@@ -149,10 +149,10 @@
     {
       "code": "11530",
       "name": "서울특별시 구로구",
-      "asset": "sales-11530-a27f611fd435.json.gz",
+      "asset": "sales-11530-a5656248762f.json.gz",
       "apartments": 304,
       "records": 3763,
-      "cancelled": 61
+      "cancelled": 62
     },
     {
       "code": "11545",
@@ -176,7 +176,7 @@
       "asset": "sales-11590-98b619ce914b.json.gz",
       "apartments": 180,
       "records": 2064,
-      "cancelled": 55
+      "cancelled": 56
     },
     {
       "code": "11620",
@@ -573,10 +573,10 @@
     {
       "code": "41591",
       "name": "경기도 화성시 만세구",
-      "asset": "sales-41591-2d823c8e9f18.json.gz",
+      "asset": "sales-41591-51b25b99f896.json.gz",
       "apartments": 79,
       "records": 1277,
-      "cancelled": 60
+      "cancelled": 61
     },
     {
       "code": "41593",
@@ -584,7 +584,7 @@
       "asset": "sales-41593-88e82d77297d.json.gz",
       "apartments": 63,
       "records": 1934,
-      "cancelled": 91
+      "cancelled": 92
     },
     {
       "code": "41595",
@@ -605,10 +605,10 @@
     {
       "code": "41610",
       "name": "경기도 광주시",
-      "asset": "sales-41610-3d4de431ba33.json.gz",
+      "asset": "sales-41610-9177bb8909ce.json.gz",
       "apartments": 144,
       "records": 3410,
-      "cancelled": 145
+      "cancelled": 146
     },
     {
       "code": "41630",
