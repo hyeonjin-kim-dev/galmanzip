@@ -1,6 +1,6 @@
 {
-  "apiRequests": 995,
-  "collectedOn": "2026-12-13",
+  "apiRequests": 972,
+  "collectedOn": "2026-12-14",
   "months": [
     "202601",
     "202602",
@@ -63,7 +63,7 @@
       "name": "서울특별시 동대문구",
       "asset": "sales-11230-542faee49879.json.gz",
       "apartments": 246,
-      "records": 2956,
+      "records": 2957,
       "cancelled": 108
     },
     {
@@ -229,9 +229,9 @@
     {
       "code": "41111",
       "name": "경기도 수원시 장안구",
-      "asset": "sales-41111-58cf347955ad.json.gz",
+      "asset": "sales-41111-e7706ecb2cb6.json.gz",
       "apartments": 138,
-      "records": 2948,
+      "records": 2956,
       "cancelled": 46
     },
     {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ready",
-  "collectedOn": "2026-12-13",
+  "collectedOn": "2026-12-14",
   "months": [
     "202601",
     "202602",
@@ -155,7 +155,7 @@
     {
       "code": "41111",
       "name": "경기도 수원시 장안구",
-      "asset": "sales-41111-58cf347955ad.json.gz"
+      "asset": "sales-41111-e7706ecb2cb6.json.gz"
     },
     {
       "code": "41113",
